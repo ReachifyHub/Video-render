@@ -1,0 +1,6 @@
+{
+  "name": "Trillion Dollar Morning — 3D Animated Story",
+  "description": "Synchronized 3D animated storytelling short built with Three.js, React Three Fiber, and Remotion, driven frame-by-frame by voiceover word timestamps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

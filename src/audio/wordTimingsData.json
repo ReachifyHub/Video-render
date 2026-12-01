@@ -1,0 +1,1628 @@
+{
+  "transcript": "You wake up, grab your phone, and open your banking app. There is a one followed by 12 zeros sitting in your checking account, a trillion dollars. Before you even make coffee, the problems start. Your bank's fraud system locks the account immediately. Soon after, your phone starts blowing up with blocked numbers from Washington because someone at the Federal Reserve thinks a foreign government just broke the financial system. Let's say the money is completely legal though. Your brain still hits a wall. A million dollars changes your lifestyle. A billion dollars buys you influence. A trillion dollars isn't wealth anymore. It's a geopolitical event. You could spend a million dollars every single day for the rest of your life, and the number on your screen wouldn't even look like it moved. Price tags simply stop existing. You don't buy a mansion. You buy the entire ZIP code. You don't invest in a company. You buy the whole industry plus the power grid running it. Then the real catch sets in. Nothing costs anything to you, which sounds like paradise until you realize nobody will ever be completely honest with you again. Every friend, every date, every handshake comes with an angle. You didn't just get rich overnight. You accidentally turned yourself into a mid sized country, and now you have to figure out how to govern yourself before lunch.",
+  "duration": 0,
+  "words": [
+    {
+      "word": "you",
+      "start": 0.0,
+      "end": 0.16,
+      "confidence": 0.9902344,
+      "punctuated_word": "You"
+    },
+    {
+      "word": "wake",
+      "start": 0.16,
+      "end": 0.39999998,
+      "confidence": 1.0,
+      "punctuated_word": "wake"
+    },
+    {
+      "word": "up",
+      "start": 0.39999998,
+      "end": 0.79999995,
+      "confidence": 0.9802246,
+      "punctuated_word": "up,"
+    },
+    {
+      "word": "grab",
+      "start": 0.79999995,
+      "end": 1.04,
+      "confidence": 1.0,
+      "punctuated_word": "grab"
+    },
+    {
+      "word": "your",
+      "start": 1.04,
+      "end": 1.28,
+      "confidence": 1.0,
+      "punctuated_word": "your"
+    },
+    {
+      "word": "phone",
+      "start": 1.28,
+      "end": 1.76,
+      "confidence": 0.98168945,
+      "punctuated_word": "phone,"
+    },
+    {
+      "word": "and",
+      "start": 2.1599998,
+      "end": 2.32,
+      "confidence": 1.0,
+      "punctuated_word": "and"
+    },
+    {
+      "word": "open",
+      "start": 2.32,
+      "end": 2.56,
+      "confidence": 1.0,
+      "punctuated_word": "open"
+    },
+    {
+      "word": "your",
+      "start": 2.56,
+      "end": 2.72,
+      "confidence": 1.0,
+      "punctuated_word": "your"
+    },
+    {
+      "word": "banking",
+      "start": 2.72,
+      "end": 2.96,
+      "confidence": 1.0,
+      "punctuated_word": "banking"
+    },
+    {
+      "word": "app",
+      "start": 2.96,
+      "end": 3.36,
+      "confidence": 0.9970703,
+      "punctuated_word": "app."
+    },
+    {
+      "word": "there",
+      "start": 3.36,
+      "end": 3.6,
+      "confidence": 1.0,
+      "punctuated_word": "There"
+    },
+    {
+      "word": "is",
+      "start": 3.6,
+      "end": 3.6799998,
+      "confidence": 0.7290039,
+      "punctuated_word": "is"
+    },
+    {
+      "word": "a",
+      "start": 3.6799998,
+      "end": 3.84,
+      "confidence": 0.9970703,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "one",
+      "start": 3.84,
+      "end": 4.48,
+      "confidence": 1.0,
+      "punctuated_word": "one"
+    },
+    {
+      "word": "followed",
+      "start": 4.64,
+      "end": 5.12,
+      "confidence": 0.8828125,
+      "punctuated_word": "followed"
+    },
+    {
+      "word": "by",
+      "start": 5.12,
+      "end": 5.2799997,
+      "confidence": 1.0,
+      "punctuated_word": "by"
+    },
+    {
+      "word": "12",
+      "start": 5.2799997,
+      "end": 5.7599998,
+      "confidence": 1.0,
+      "punctuated_word": "12"
+    },
+    {
+      "word": "zeros",
+      "start": 5.7599998,
+      "end": 6.3199997,
+      "confidence": 0.9863281,
+      "punctuated_word": "zeros"
+    },
+    {
+      "word": "sitting",
+      "start": 6.3199997,
+      "end": 6.72,
+      "confidence": 0.9980469,
+      "punctuated_word": "sitting"
+    },
+    {
+      "word": "in",
+      "start": 6.72,
+      "end": 6.8799996,
+      "confidence": 1.0,
+      "punctuated_word": "in"
+    },
+    {
+      "word": "your",
+      "start": 6.8799996,
+      "end": 7.04,
+      "confidence": 1.0,
+      "punctuated_word": "your"
+    },
+    {
+      "word": "checking",
+      "start": 7.04,
+      "end": 7.2799997,
+      "confidence": 1.0,
+      "punctuated_word": "checking"
+    },
+    {
+      "word": "account",
+      "start": 7.2799997,
+      "end": 7.8399997,
+      "confidence": 0.8671875,
+      "punctuated_word": "account,"
+    },
+    {
+      "word": "a",
+      "start": 7.8399997,
+      "end": 8.0,
+      "confidence": 1.0,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "trillion",
+      "start": 8.0,
+      "end": 8.32,
+      "confidence": 1.0,
+      "punctuated_word": "trillion"
+    },
+    {
+      "word": "dollars",
+      "start": 8.32,
+      "end": 8.88,
+      "confidence": 0.99609375,
+      "punctuated_word": "dollars."
+    },
+    {
+      "word": "before",
+      "start": 8.88,
+      "end": 9.12,
+      "confidence": 1.0,
+      "punctuated_word": "Before"
+    },
+    {
+      "word": "you",
+      "start": 9.12,
+      "end": 9.2,
+      "confidence": 1.0,
+      "punctuated_word": "you"
+    },
+    {
+      "word": "even",
+      "start": 9.2,
+      "end": 9.44,
+      "confidence": 1.0,
+      "punctuated_word": "even"
+    },
+    {
+      "word": "make",
+      "start": 9.44,
+      "end": 9.599999,
+      "confidence": 0.99902344,
+      "punctuated_word": "make"
+    },
+    {
+      "word": "coffee",
+      "start": 9.599999,
+      "end": 10.16,
+      "confidence": 0.99560547,
+      "punctuated_word": "coffee,"
+    },
+    {
+      "word": "the",
+      "start": 10.16,
+      "end": 10.24,
+      "confidence": 1.0,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "problems",
+      "start": 10.24,
+      "end": 10.559999,
+      "confidence": 0.71191406,
+      "punctuated_word": "problems"
+    },
+    {
+      "word": "start",
+      "start": 10.559999,
+      "end": 11.2,
+      "confidence": 0.99902344,
+      "punctuated_word": "start."
+    },
+    {
+      "word": "your",
+      "start": 11.44,
+      "end": 11.679999,
+      "confidence": 0.9970703,
+      "punctuated_word": "Your"
+    },
+    {
+      "word": "bank's",
+      "start": 11.679999,
+      "end": 12.0,
+      "confidence": 0.9921875,
+      "punctuated_word": "bank's"
+    },
+    {
+      "word": "fraud",
+      "start": 12.0,
+      "end": 12.24,
+      "confidence": 1.0,
+      "punctuated_word": "fraud"
+    },
+    {
+      "word": "system",
+      "start": 12.24,
+      "end": 12.48,
+      "confidence": 1.0,
+      "punctuated_word": "system"
+    },
+    {
+      "word": "locks",
+      "start": 12.48,
+      "end": 12.799999,
+      "confidence": 0.9980469,
+      "punctuated_word": "locks"
+    },
+    {
+      "word": "the",
+      "start": 12.799999,
+      "end": 12.96,
+      "confidence": 1.0,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "account",
+      "start": 12.96,
+      "end": 13.2,
+      "confidence": 1.0,
+      "punctuated_word": "account"
+    },
+    {
+      "word": "immediately",
+      "start": 13.2,
+      "end": 13.679999,
+      "confidence": 0.99365234,
+      "punctuated_word": "immediately."
+    },
+    {
+      "word": "soon",
+      "start": 14.445,
+      "end": 14.844999,
+      "confidence": 1.0,
+      "punctuated_word": "Soon"
+    },
+    {
+      "word": "after",
+      "start": 14.844999,
+      "end": 15.165,
+      "confidence": 0.88549805,
+      "punctuated_word": "after,"
+    },
+    {
+      "word": "your",
+      "start": 15.165,
+      "end": 15.245,
+      "confidence": 0.99902344,
+      "punctuated_word": "your"
+    },
+    {
+      "word": "phone",
+      "start": 15.245,
+      "end": 15.485,
+      "confidence": 0.99902344,
+      "punctuated_word": "phone"
+    },
+    {
+      "word": "starts",
+      "start": 15.485,
+      "end": 15.724999,
+      "confidence": 1.0,
+      "punctuated_word": "starts"
+    },
+    {
+      "word": "blowing",
+      "start": 15.724999,
+      "end": 16.045,
+      "confidence": 1.0,
+      "punctuated_word": "blowing"
+    },
+    {
+      "word": "up",
+      "start": 16.045,
+      "end": 16.205,
+      "confidence": 1.0,
+      "punctuated_word": "up"
+    },
+    {
+      "word": "with",
+      "start": 16.205,
+      "end": 16.365,
+      "confidence": 1.0,
+      "punctuated_word": "with"
+    },
+    {
+      "word": "blocked",
+      "start": 16.365,
+      "end": 16.685,
+      "confidence": 1.0,
+      "punctuated_word": "blocked"
+    },
+    {
+      "word": "numbers",
+      "start": 16.685,
+      "end": 17.085,
+      "confidence": 1.0,
+      "punctuated_word": "numbers"
+    },
+    {
+      "word": "from",
+      "start": 17.085,
+      "end": 17.324999,
+      "confidence": 0.9970703,
+      "punctuated_word": "from"
+    },
+    {
+      "word": "washington",
+      "start": 17.324999,
+      "end": 18.045,
+      "confidence": 1.0,
+      "punctuated_word": "Washington"
+    },
+    {
+      "word": "because",
+      "start": 18.125,
+      "end": 18.525,
+      "confidence": 0.82714844,
+      "punctuated_word": "because"
+    },
+    {
+      "word": "someone",
+      "start": 18.525,
+      "end": 18.925,
+      "confidence": 0.99609375,
+      "punctuated_word": "someone"
+    },
+    {
+      "word": "at",
+      "start": 18.925,
+      "end": 19.085,
+      "confidence": 0.94384766,
+      "punctuated_word": "at"
+    },
+    {
+      "word": "the",
+      "start": 19.085,
+      "end": 19.164999,
+      "confidence": 0.9980469,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "federal",
+      "start": 19.164999,
+      "end": 19.404999,
+      "confidence": 0.7607422,
+      "punctuated_word": "Federal"
+    },
+    {
+      "word": "reserve",
+      "start": 19.404999,
+      "end": 19.724998,
+      "confidence": 0.9980469,
+      "punctuated_word": "Reserve"
+    },
+    {
+      "word": "thinks",
+      "start": 19.724998,
+      "end": 20.045,
+      "confidence": 0.99902344,
+      "punctuated_word": "thinks"
+    },
+    {
+      "word": "a",
+      "start": 20.045,
+      "end": 20.205,
+      "confidence": 0.7026367,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "foreign",
+      "start": 20.205,
+      "end": 20.525,
+      "confidence": 1.0,
+      "punctuated_word": "foreign"
+    },
+    {
+      "word": "government",
+      "start": 20.525,
+      "end": 20.845,
+      "confidence": 1.0,
+      "punctuated_word": "government"
+    },
+    {
+      "word": "just",
+      "start": 20.845,
+      "end": 21.085,
+      "confidence": 0.99902344,
+      "punctuated_word": "just"
+    },
+    {
+      "word": "broke",
+      "start": 21.085,
+      "end": 21.324999,
+      "confidence": 1.0,
+      "punctuated_word": "broke"
+    },
+    {
+      "word": "the",
+      "start": 21.324999,
+      "end": 21.485,
+      "confidence": 1.0,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "financial",
+      "start": 21.485,
+      "end": 21.885,
+      "confidence": 1.0,
+      "punctuated_word": "financial"
+    },
+    {
+      "word": "system",
+      "start": 21.885,
+      "end": 22.285,
+      "confidence": 1.0,
+      "punctuated_word": "system."
+    },
+    {
+      "word": "let's",
+      "start": 22.285,
+      "end": 22.525,
+      "confidence": 0.9995117,
+      "punctuated_word": "Let's"
+    },
+    {
+      "word": "say",
+      "start": 22.525,
+      "end": 22.605,
+      "confidence": 1.0,
+      "punctuated_word": "say"
+    },
+    {
+      "word": "the",
+      "start": 22.605,
+      "end": 22.765,
+      "confidence": 0.98535156,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "money",
+      "start": 22.765,
+      "end": 23.005,
+      "confidence": 1.0,
+      "punctuated_word": "money"
+    },
+    {
+      "word": "is",
+      "start": 23.005,
+      "end": 23.165,
+      "confidence": 1.0,
+      "punctuated_word": "is"
+    },
+    {
+      "word": "completely",
+      "start": 23.165,
+      "end": 23.645,
+      "confidence": 1.0,
+      "punctuated_word": "completely"
+    },
+    {
+      "word": "legal",
+      "start": 23.645,
+      "end": 23.965,
+      "confidence": 0.99902344,
+      "punctuated_word": "legal"
+    },
+    {
+      "word": "though",
+      "start": 23.965,
+      "end": 24.365,
+      "confidence": 0.7792969,
+      "punctuated_word": "though."
+    },
+    {
+      "word": "your",
+      "start": 24.365,
+      "end": 24.525,
+      "confidence": 0.99902344,
+      "punctuated_word": "Your"
+    },
+    {
+      "word": "brain",
+      "start": 24.525,
+      "end": 24.765,
+      "confidence": 0.99902344,
+      "punctuated_word": "brain"
+    },
+    {
+      "word": "still",
+      "start": 24.765,
+      "end": 25.005,
+      "confidence": 0.99902344,
+      "punctuated_word": "still"
+    },
+    {
+      "word": "hits",
+      "start": 25.005,
+      "end": 25.244999,
+      "confidence": 0.9980469,
+      "punctuated_word": "hits"
+    },
+    {
+      "word": "a",
+      "start": 25.244999,
+      "end": 25.404999,
+      "confidence": 0.99902344,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "wall",
+      "start": 25.404999,
+      "end": 25.805,
+      "confidence": 0.98999023,
+      "punctuated_word": "wall."
+    },
+    {
+      "word": "a",
+      "start": 25.805,
+      "end": 25.965,
+      "confidence": 1.0,
+      "punctuated_word": "A"
+    },
+    {
+      "word": "million",
+      "start": 25.965,
+      "end": 26.204998,
+      "confidence": 0.99902344,
+      "punctuated_word": "million"
+    },
+    {
+      "word": "dollars",
+      "start": 26.204998,
+      "end": 26.605,
+      "confidence": 0.99902344,
+      "punctuated_word": "dollars"
+    },
+    {
+      "word": "changes",
+      "start": 26.605,
+      "end": 27.085,
+      "confidence": 0.98828125,
+      "punctuated_word": "changes"
+    },
+    {
+      "word": "your",
+      "start": 27.085,
+      "end": 27.325,
+      "confidence": 1.0,
+      "punctuated_word": "your"
+    },
+    {
+      "word": "lifestyle",
+      "start": 27.325,
+      "end": 27.645,
+      "confidence": 0.9758301,
+      "punctuated_word": "lifestyle."
+    },
+    {
+      "word": "a",
+      "start": 28.41,
+      "end": 28.73,
+      "confidence": 1.0,
+      "punctuated_word": "A"
+    },
+    {
+      "word": "billion",
+      "start": 28.73,
+      "end": 29.05,
+      "confidence": 1.0,
+      "punctuated_word": "billion"
+    },
+    {
+      "word": "dollars",
+      "start": 29.05,
+      "end": 29.29,
+      "confidence": 0.99902344,
+      "punctuated_word": "dollars"
+    },
+    {
+      "word": "buys",
+      "start": 29.29,
+      "end": 29.61,
+      "confidence": 0.99902344,
+      "punctuated_word": "buys"
+    },
+    {
+      "word": "you",
+      "start": 29.61,
+      "end": 29.85,
+      "confidence": 0.9970703,
+      "punctuated_word": "you"
+    },
+    {
+      "word": "influence",
+      "start": 29.85,
+      "end": 30.49,
+      "confidence": 0.9921875,
+      "punctuated_word": "influence."
+    },
+    {
+      "word": "a",
+      "start": 30.57,
+      "end": 30.81,
+      "confidence": 1.0,
+      "punctuated_word": "A"
+    },
+    {
+      "word": "trillion",
+      "start": 30.81,
+      "end": 31.130001,
+      "confidence": 1.0,
+      "punctuated_word": "trillion"
+    },
+    {
+      "word": "dollars",
+      "start": 31.130001,
+      "end": 31.53,
+      "confidence": 0.99902344,
+      "punctuated_word": "dollars"
+    },
+    {
+      "word": "isn't",
+      "start": 31.53,
+      "end": 31.93,
+      "confidence": 0.9995117,
+      "punctuated_word": "isn't"
+    },
+    {
+      "word": "wealth",
+      "start": 31.93,
+      "end": 32.17,
+      "confidence": 1.0,
+      "punctuated_word": "wealth"
+    },
+    {
+      "word": "anymore",
+      "start": 32.17,
+      "end": 32.73,
+      "confidence": 0.98291016,
+      "punctuated_word": "anymore."
+    },
+    {
+      "word": "it's",
+      "start": 32.73,
+      "end": 32.97,
+      "confidence": 1.0,
+      "punctuated_word": "It's"
+    },
+    {
+      "word": "a",
+      "start": 32.97,
+      "end": 33.13,
+      "confidence": 1.0,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "geopolitical",
+      "start": 33.13,
+      "end": 33.77,
+      "confidence": 0.99902344,
+      "punctuated_word": "geopolitical"
+    },
+    {
+      "word": "event",
+      "start": 33.77,
+      "end": 34.489998,
+      "confidence": 1.0,
+      "punctuated_word": "event."
+    },
+    {
+      "word": "you",
+      "start": 34.489998,
+      "end": 34.65,
+      "confidence": 1.0,
+      "punctuated_word": "You"
+    },
+    {
+      "word": "could",
+      "start": 34.65,
+      "end": 34.81,
+      "confidence": 0.99121094,
+      "punctuated_word": "could"
+    },
+    {
+      "word": "spend",
+      "start": 34.81,
+      "end": 34.97,
+      "confidence": 1.0,
+      "punctuated_word": "spend"
+    },
+    {
+      "word": "a",
+      "start": 34.97,
+      "end": 35.21,
+      "confidence": 0.99609375,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "million",
+      "start": 35.21,
+      "end": 35.53,
+      "confidence": 0.99902344,
+      "punctuated_word": "million"
+    },
+    {
+      "word": "dollars",
+      "start": 35.53,
+      "end": 35.93,
+      "confidence": 1.0,
+      "punctuated_word": "dollars"
+    },
+    {
+      "word": "every",
+      "start": 35.93,
+      "end": 36.33,
+      "confidence": 1.0,
+      "punctuated_word": "every"
+    },
+    {
+      "word": "single",
+      "start": 36.33,
+      "end": 36.57,
+      "confidence": 1.0,
+      "punctuated_word": "single"
+    },
+    {
+      "word": "day",
+      "start": 36.57,
+      "end": 36.809998,
+      "confidence": 1.0,
+      "punctuated_word": "day"
+    },
+    {
+      "word": "for",
+      "start": 36.809998,
+      "end": 36.97,
+      "confidence": 1.0,
+      "punctuated_word": "for"
+    },
+    {
+      "word": "the",
+      "start": 36.97,
+      "end": 37.05,
+      "confidence": 1.0,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "rest",
+      "start": 37.05,
+      "end": 37.21,
+      "confidence": 1.0,
+      "punctuated_word": "rest"
+    },
+    {
+      "word": "of",
+      "start": 37.21,
+      "end": 37.29,
+      "confidence": 0.99902344,
+      "punctuated_word": "of"
+    },
+    {
+      "word": "your",
+      "start": 37.29,
+      "end": 37.45,
+      "confidence": 1.0,
+      "punctuated_word": "your"
+    },
+    {
+      "word": "life",
+      "start": 37.45,
+      "end": 37.93,
+      "confidence": 0.9082031,
+      "punctuated_word": "life,"
+    },
+    {
+      "word": "and",
+      "start": 38.010002,
+      "end": 38.33,
+      "confidence": 1.0,
+      "punctuated_word": "and"
+    },
+    {
+      "word": "the",
+      "start": 38.33,
+      "end": 38.41,
+      "confidence": 0.99902344,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "number",
+      "start": 38.41,
+      "end": 38.65,
+      "confidence": 1.0,
+      "punctuated_word": "number"
+    },
+    {
+      "word": "on",
+      "start": 38.65,
+      "end": 38.809998,
+      "confidence": 1.0,
+      "punctuated_word": "on"
+    },
+    {
+      "word": "your",
+      "start": 38.809998,
+      "end": 38.97,
+      "confidence": 1.0,
+      "punctuated_word": "your"
+    },
+    {
+      "word": "screen",
+      "start": 38.97,
+      "end": 39.29,
+      "confidence": 1.0,
+      "punctuated_word": "screen"
+    },
+    {
+      "word": "wouldn't",
+      "start": 39.29,
+      "end": 39.61,
+      "confidence": 1.0,
+      "punctuated_word": "wouldn't"
+    },
+    {
+      "word": "even",
+      "start": 39.61,
+      "end": 39.93,
+      "confidence": 1.0,
+      "punctuated_word": "even"
+    },
+    {
+      "word": "look",
+      "start": 39.93,
+      "end": 40.09,
+      "confidence": 1.0,
+      "punctuated_word": "look"
+    },
+    {
+      "word": "like",
+      "start": 40.09,
+      "end": 40.25,
+      "confidence": 1.0,
+      "punctuated_word": "like"
+    },
+    {
+      "word": "it",
+      "start": 40.25,
+      "end": 40.41,
+      "confidence": 1.0,
+      "punctuated_word": "it"
+    },
+    {
+      "word": "moved",
+      "start": 40.41,
+      "end": 40.97,
+      "confidence": 0.99609375,
+      "punctuated_word": "moved."
+    },
+    {
+      "word": "price",
+      "start": 40.97,
+      "end": 41.21,
+      "confidence": 0.9941406,
+      "punctuated_word": "Price"
+    },
+    {
+      "word": "tags",
+      "start": 41.21,
+      "end": 41.77,
+      "confidence": 1.0,
+      "punctuated_word": "tags"
+    },
+    {
+      "word": "simply",
+      "start": 41.77,
+      "end": 42.489998,
+      "confidence": 0.9482422,
+      "punctuated_word": "simply"
+    },
+    {
+      "word": "stop",
+      "start": 42.489998,
+      "end": 42.809998,
+      "confidence": 0.99121094,
+      "punctuated_word": "stop"
+    },
+    {
+      "word": "existing",
+      "start": 42.809998,
+      "end": 43.21,
+      "confidence": 1.0,
+      "punctuated_word": "existing."
+    },
+    {
+      "word": "you",
+      "start": 43.365,
+      "end": 43.605003,
+      "confidence": 1.0,
+      "punctuated_word": "You"
+    },
+    {
+      "word": "don't",
+      "start": 43.605003,
+      "end": 43.765003,
+      "confidence": 0.99853516,
+      "punctuated_word": "don't"
+    },
+    {
+      "word": "buy",
+      "start": 43.765003,
+      "end": 43.925003,
+      "confidence": 0.99902344,
+      "punctuated_word": "buy"
+    },
+    {
+      "word": "a",
+      "start": 43.925003,
+      "end": 44.085003,
+      "confidence": 1.0,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "mansion",
+      "start": 44.085003,
+      "end": 44.645,
+      "confidence": 0.8704427,
+      "punctuated_word": "mansion."
+    },
+    {
+      "word": "you",
+      "start": 44.645,
+      "end": 44.885002,
+      "confidence": 0.99902344,
+      "punctuated_word": "You"
+    },
+    {
+      "word": "buy",
+      "start": 44.885002,
+      "end": 45.125,
+      "confidence": 0.99902344,
+      "punctuated_word": "buy"
+    },
+    {
+      "word": "the",
+      "start": 45.125,
+      "end": 45.285,
+      "confidence": 1.0,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "entire",
+      "start": 45.285,
+      "end": 45.765003,
+      "confidence": 1.0,
+      "punctuated_word": "entire"
+    },
+    {
+      "word": "zip",
+      "start": 45.765003,
+      "end": 46.005,
+      "confidence": 0.7050781,
+      "punctuated_word": "ZIP"
+    },
+    {
+      "word": "code",
+      "start": 46.005,
+      "end": 46.565002,
+      "confidence": 0.9975586,
+      "punctuated_word": "code."
+    },
+    {
+      "word": "you",
+      "start": 46.965,
+      "end": 47.125,
+      "confidence": 1.0,
+      "punctuated_word": "You"
+    },
+    {
+      "word": "don't",
+      "start": 47.125,
+      "end": 47.285,
+      "confidence": 1.0,
+      "punctuated_word": "don't"
+    },
+    {
+      "word": "invest",
+      "start": 47.285,
+      "end": 47.525,
+      "confidence": 1.0,
+      "punctuated_word": "invest"
+    },
+    {
+      "word": "in",
+      "start": 47.525,
+      "end": 47.685,
+      "confidence": 0.99902344,
+      "punctuated_word": "in"
+    },
+    {
+      "word": "a",
+      "start": 47.685,
+      "end": 47.845,
+      "confidence": 0.9980469,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "company",
+      "start": 47.845,
+      "end": 48.325,
+      "confidence": 0.9133301,
+      "punctuated_word": "company."
+    },
+    {
+      "word": "you",
+      "start": 48.325,
+      "end": 48.485,
+      "confidence": 1.0,
+      "punctuated_word": "You"
+    },
+    {
+      "word": "buy",
+      "start": 48.485,
+      "end": 48.725002,
+      "confidence": 0.99902344,
+      "punctuated_word": "buy"
+    },
+    {
+      "word": "the",
+      "start": 48.725002,
+      "end": 48.885002,
+      "confidence": 1.0,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "whole",
+      "start": 48.885002,
+      "end": 49.205,
+      "confidence": 1.0,
+      "punctuated_word": "whole"
+    },
+    {
+      "word": "industry",
+      "start": 49.205,
+      "end": 49.765,
+      "confidence": 1.0,
+      "punctuated_word": "industry"
+    },
+    {
+      "word": "plus",
+      "start": 49.765,
+      "end": 50.245003,
+      "confidence": 0.7866211,
+      "punctuated_word": "plus"
+    },
+    {
+      "word": "the",
+      "start": 50.245003,
+      "end": 50.405003,
+      "confidence": 1.0,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "power",
+      "start": 50.405003,
+      "end": 50.725002,
+      "confidence": 0.99902344,
+      "punctuated_word": "power"
+    },
+    {
+      "word": "grid",
+      "start": 50.725002,
+      "end": 50.965,
+      "confidence": 1.0,
+      "punctuated_word": "grid"
+    },
+    {
+      "word": "running",
+      "start": 50.965,
+      "end": 51.205,
+      "confidence": 1.0,
+      "punctuated_word": "running"
+    },
+    {
+      "word": "it",
+      "start": 51.205,
+      "end": 51.605003,
+      "confidence": 0.9655762,
+      "punctuated_word": "it."
+    },
+    {
+      "word": "then",
+      "start": 51.605003,
+      "end": 51.845,
+      "confidence": 1.0,
+      "punctuated_word": "Then"
+    },
+    {
+      "word": "the",
+      "start": 51.845,
+      "end": 52.085003,
+      "confidence": 0.9790039,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "real",
+      "start": 52.085003,
+      "end": 52.325,
+      "confidence": 0.99902344,
+      "punctuated_word": "real"
+    },
+    {
+      "word": "catch",
+      "start": 52.325,
+      "end": 52.565002,
+      "confidence": 0.99609375,
+      "punctuated_word": "catch"
+    },
+    {
+      "word": "sets",
+      "start": 52.565002,
+      "end": 52.885002,
+      "confidence": 0.9980469,
+      "punctuated_word": "sets"
+    },
+    {
+      "word": "in",
+      "start": 52.885002,
+      "end": 53.365,
+      "confidence": 0.91918945,
+      "punctuated_word": "in."
+    },
+    {
+      "word": "nothing",
+      "start": 53.365,
+      "end": 53.685,
+      "confidence": 0.99902344,
+      "punctuated_word": "Nothing"
+    },
+    {
+      "word": "costs",
+      "start": 53.685,
+      "end": 54.085,
+      "confidence": 0.9394531,
+      "punctuated_word": "costs"
+    },
+    {
+      "word": "anything",
+      "start": 54.085,
+      "end": 54.565002,
+      "confidence": 0.9970703,
+      "punctuated_word": "anything"
+    },
+    {
+      "word": "to",
+      "start": 54.565002,
+      "end": 54.725002,
+      "confidence": 0.99902344,
+      "punctuated_word": "to"
+    },
+    {
+      "word": "you",
+      "start": 54.725002,
+      "end": 55.045002,
+      "confidence": 0.94433594,
+      "punctuated_word": "you,"
+    },
+    {
+      "word": "which",
+      "start": 55.045002,
+      "end": 55.205,
+      "confidence": 0.99902344,
+      "punctuated_word": "which"
+    },
+    {
+      "word": "sounds",
+      "start": 55.205,
+      "end": 55.525,
+      "confidence": 0.9951172,
+      "punctuated_word": "sounds"
+    },
+    {
+      "word": "like",
+      "start": 55.525,
+      "end": 55.685,
+      "confidence": 0.9970703,
+      "punctuated_word": "like"
+    },
+    {
+      "word": "paradise",
+      "start": 55.685,
+      "end": 56.165,
+      "confidence": 0.99609375,
+      "punctuated_word": "paradise"
+    },
+    {
+      "word": "until",
+      "start": 56.165,
+      "end": 56.565002,
+      "confidence": 0.99121094,
+      "punctuated_word": "until"
+    },
+    {
+      "word": "you",
+      "start": 56.565002,
+      "end": 56.725002,
+      "confidence": 0.99609375,
+      "punctuated_word": "you"
+    },
+    {
+      "word": "realize",
+      "start": 56.725002,
+      "end": 57.205,
+      "confidence": 0.9873047,
+      "punctuated_word": "realize"
+    },
+    {
+      "word": "nobody",
+      "start": 57.205,
+      "end": 57.845,
+      "confidence": 0.98291016,
+      "punctuated_word": "nobody"
+    },
+    {
+      "word": "will",
+      "start": 57.845,
+      "end": 58.085,
+      "confidence": 0.984375,
+      "punctuated_word": "will"
+    },
+    {
+      "word": "ever",
+      "start": 58.085,
+      "end": 58.405003,
+      "confidence": 0.9790039,
+      "punctuated_word": "ever"
+    },
+    {
+      "word": "be",
+      "start": 58.405003,
+      "end": 59.525,
+      "confidence": 0.9741211,
+      "punctuated_word": "be"
+    },
+    {
+      "word": "completely",
+      "start": 58.77,
+      "end": 59.09,
+      "confidence": 0.99902344,
+      "punctuated_word": "completely"
+    },
+    {
+      "word": "honest",
+      "start": 59.09,
+      "end": 59.49,
+      "confidence": 1.0,
+      "punctuated_word": "honest"
+    },
+    {
+      "word": "with",
+      "start": 59.49,
+      "end": 59.65,
+      "confidence": 1.0,
+      "punctuated_word": "with"
+    },
+    {
+      "word": "you",
+      "start": 59.65,
+      "end": 59.81,
+      "confidence": 1.0,
+      "punctuated_word": "you"
+    },
+    {
+      "word": "again",
+      "start": 59.81,
+      "end": 60.37,
+      "confidence": 0.9902344,
+      "punctuated_word": "again."
+    },
+    {
+      "word": "every",
+      "start": 60.37,
+      "end": 60.61,
+      "confidence": 1.0,
+      "punctuated_word": "Every"
+    },
+    {
+      "word": "friend",
+      "start": 60.61,
+      "end": 61.25,
+      "confidence": 0.99365234,
+      "punctuated_word": "friend,"
+    },
+    {
+      "word": "every",
+      "start": 61.49,
+      "end": 61.73,
+      "confidence": 1.0,
+      "punctuated_word": "every"
+    },
+    {
+      "word": "date",
+      "start": 61.73,
+      "end": 62.37,
+      "confidence": 0.99658203,
+      "punctuated_word": "date,"
+    },
+    {
+      "word": "every",
+      "start": 62.53,
+      "end": 62.85,
+      "confidence": 0.9970703,
+      "punctuated_word": "every"
+    },
+    {
+      "word": "handshake",
+      "start": 62.85,
+      "end": 63.41,
+      "confidence": 0.9996745,
+      "punctuated_word": "handshake"
+    },
+    {
+      "word": "comes",
+      "start": 63.41,
+      "end": 63.73,
+      "confidence": 0.99902344,
+      "punctuated_word": "comes"
+    },
+    {
+      "word": "with",
+      "start": 63.73,
+      "end": 63.89,
+      "confidence": 1.0,
+      "punctuated_word": "with"
+    },
+    {
+      "word": "an",
+      "start": 63.89,
+      "end": 64.05,
+      "confidence": 0.99902344,
+      "punctuated_word": "an"
+    },
+    {
+      "word": "angle",
+      "start": 64.05,
+      "end": 64.45,
+      "confidence": 0.99853516,
+      "punctuated_word": "angle."
+    },
+    {
+      "word": "you",
+      "start": 64.45,
+      "end": 64.61,
+      "confidence": 1.0,
+      "punctuated_word": "You"
+    },
+    {
+      "word": "didn't",
+      "start": 64.61,
+      "end": 64.85,
+      "confidence": 0.9995117,
+      "punctuated_word": "didn't"
+    },
+    {
+      "word": "just",
+      "start": 64.85,
+      "end": 64.93,
+      "confidence": 0.99902344,
+      "punctuated_word": "just"
+    },
+    {
+      "word": "get",
+      "start": 64.93,
+      "end": 65.09,
+      "confidence": 1.0,
+      "punctuated_word": "get"
+    },
+    {
+      "word": "rich",
+      "start": 65.09,
+      "end": 65.33,
+      "confidence": 1.0,
+      "punctuated_word": "rich"
+    },
+    {
+      "word": "overnight",
+      "start": 65.33,
+      "end": 65.97,
+      "confidence": 0.8989258,
+      "punctuated_word": "overnight."
+    },
+    {
+      "word": "you",
+      "start": 65.97,
+      "end": 66.21,
+      "confidence": 1.0,
+      "punctuated_word": "You"
+    },
+    {
+      "word": "accidentally",
+      "start": 66.21,
+      "end": 66.770004,
+      "confidence": 0.99902344,
+      "punctuated_word": "accidentally"
+    },
+    {
+      "word": "turned",
+      "start": 66.770004,
+      "end": 67.17,
+      "confidence": 0.9951172,
+      "punctuated_word": "turned"
+    },
+    {
+      "word": "yourself",
+      "start": 67.17,
+      "end": 67.57,
+      "confidence": 1.0,
+      "punctuated_word": "yourself"
+    },
+    {
+      "word": "into",
+      "start": 67.57,
+      "end": 67.81,
+      "confidence": 1.0,
+      "punctuated_word": "into"
+    },
+    {
+      "word": "a",
+      "start": 67.81,
+      "end": 67.97,
+      "confidence": 1.0,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "mid",
+      "start": 67.97,
+      "end": 68.21,
+      "confidence": 0.6323242,
+      "punctuated_word": "mid"
+    },
+    {
+      "word": "sized",
+      "start": 68.21,
+      "end": 68.53,
+      "confidence": 0.9970703,
+      "punctuated_word": "sized"
+    },
+    {
+      "word": "country",
+      "start": 68.53,
+      "end": 69.25,
+      "confidence": 0.86572266,
+      "punctuated_word": "country,"
+    },
+    {
+      "word": "and",
+      "start": 69.25,
+      "end": 69.33,
+      "confidence": 1.0,
+      "punctuated_word": "and"
+    },
+    {
+      "word": "now",
+      "start": 69.33,
+      "end": 69.49,
+      "confidence": 1.0,
+      "punctuated_word": "now"
+    },
+    {
+      "word": "you",
+      "start": 69.49,
+      "end": 69.65,
+      "confidence": 0.9863281,
+      "punctuated_word": "you"
+    },
+    {
+      "word": "have",
+      "start": 69.65,
+      "end": 69.73,
+      "confidence": 1.0,
+      "punctuated_word": "have"
+    },
+    {
+      "word": "to",
+      "start": 69.73,
+      "end": 69.81,
+      "confidence": 0.99902344,
+      "punctuated_word": "to"
+    },
+    {
+      "word": "figure",
+      "start": 69.81,
+      "end": 70.05,
+      "confidence": 1.0,
+      "punctuated_word": "figure"
+    },
+    {
+      "word": "out",
+      "start": 70.05,
+      "end": 70.13,
+      "confidence": 0.99902344,
+      "punctuated_word": "out"
+    },
+    {
+      "word": "how",
+      "start": 70.13,
+      "end": 70.29,
+      "confidence": 0.99902344,
+      "punctuated_word": "how"
+    },
+    {
+      "word": "to",
+      "start": 70.29,
+      "end": 70.45,
+      "confidence": 0.99902344,
+      "punctuated_word": "to"
+    },
+    {
+      "word": "govern",
+      "start": 70.45,
+      "end": 70.69,
+      "confidence": 1.0,
+      "punctuated_word": "govern"
+    },
+    {
+      "word": "yourself",
+      "start": 70.69,
+      "end": 71.33,
+      "confidence": 1.0,
+      "punctuated_word": "yourself"
+    },
+    {
+      "word": "before",
+      "start": 71.33,
+      "end": 71.81,
+      "confidence": 0.9863281,
+      "punctuated_word": "before"
+    },
+    {
+      "word": "lunch",
+      "start": 71.81,
+      "end": 72.13,
+      "confidence": 0.986084,
+      "punctuated_word": "lunch."
+    }
+  ],
+  "metadata": {
+    "model": "deepgram-nova-3",
+    "language": "en",
+    "confidence": 0
+  }
+}
