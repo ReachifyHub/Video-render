@@ -13,4 +13,4 @@ Config.setCrf(16);
 Config.setPixelFormat('yuv420p');
 Config.setOverwriteOutput(true);
 // Use SwiftShader-over-ANGLE (swangle) so headless Linux/CI/Docker renders WebGL cleanly out of the box
-Config.setChromiumOpenGlRenderer('swangle');
+Config.setChromiumOpenGlRenderer('angle-egl');
